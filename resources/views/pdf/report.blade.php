@@ -1,0 +1,4 @@
+@php $M = \App\Support\Money::class; @endphp
+<html><head><meta charset="utf-8">@include('pdf._style')</head><body>@include('pdf._head', ['heading' => $r['title'], 'sub' => $r['filters']['from'].' to '.$r['filters']['to']])
+<table class="l"><tr>@foreach ($r['columns'] as $c)<th @class(['r' => in_array($c[1], ['money', 'int', 'pct'])])>{{ $c[0] }}</th>@endforeach</tr>@foreach ($r['rows'] as $row)<tr>@foreach ($r['columns'] as $k => $c)<td @class(['r' => in_array($c[1], ['money', 'int', 'pct'])])>{{ $c[1] === 'money' && isset($row[$k]) ? $M::format($row[$k], $row['currency'] ?? $r['currency'], false) : ($row[$k] ?? '') }}</td>@endforeach</tr>@endforeach</table>
+<p class="m">Amounts in {{ $r['currency'] }} unless a currency is shown. Printed {{ now($tenant->timezone)->format('d M Y H:i') }}.</p></body></html>

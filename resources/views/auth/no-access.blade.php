@@ -1,0 +1,1 @@
+<x-layouts.plain title="No organization"><p class="mb-4 text-sm text-muted">Your account does not belong to an active organization. Ask your manager to invite you.</p><form method="post" action="{{ route('logout') }}">@csrf<button class="btn w-full">Sign out</button></form></x-layouts.plain>

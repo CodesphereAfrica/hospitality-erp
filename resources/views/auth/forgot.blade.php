@@ -1,0 +1,1 @@
+<x-layouts.plain title="Reset your password"><form method="post" class="space-y-4">@csrf<x-field name="email" label="Email" type="email" required autofocus /><button class="btn btn-primary w-full">Send reset link</button></form></x-layouts.plain>

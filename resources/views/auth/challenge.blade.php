@@ -1,0 +1,1 @@
+<x-layouts.plain title="Two-step sign-in"><form method="post" class="space-y-4">@csrf<p class="text-sm text-muted">Enter the 6-digit code from your authenticator app, or one of your recovery codes.</p><x-field name="code" label="Code" required autofocus autocomplete="one-time-code" /><button class="btn btn-primary w-full">Continue</button></form></x-layouts.plain>

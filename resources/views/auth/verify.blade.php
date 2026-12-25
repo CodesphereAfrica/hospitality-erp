@@ -1,0 +1,1 @@
+<x-layouts.plain title="Confirm your email"><p class="mb-4 text-sm text-muted">We sent a link to {{ auth()->user()->email }}.</p><form method="post" action="{{ route('verification.send') }}">@csrf<button class="btn btn-primary w-full">Send it again</button></form></x-layouts.plain>

@@ -1,0 +1,1 @@
+<x-layouts.plain title="Confirm it is you"><form method="post" class="space-y-4">@csrf<p class="text-sm text-muted">This action is protected. Enter your password, then try again.</p><x-field name="password" label="Password" type="password" required autofocus autocomplete="current-password" /><button class="btn btn-primary w-full">Continue</button></form></x-layouts.plain>
